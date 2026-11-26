@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -2079,7 +2080,6 @@
   <script>
     // ----------------------------------------------------------
     // 0. CANCIÓN INSTRUMENTAL RELAJANTE Y ELEGANTE (WEB AUDIO)
-    //    Melodía suave estilo piano / celesta de pastelería francesa
     // ----------------------------------------------------------
     const btnMusica = document.getElementById('control-musica');
     const txtMusica = document.getElementById('texto-musica');
@@ -2092,14 +2092,12 @@
     let intervaloMelodia = null;
     let pasoActual = 0;
 
-    // Frecuencias de notas musicales (Hz) para progresión relajante Cmaj7 - Am9 - Fmaj7 - G6
     const NOTAS = {
       F3: 174.61, G3: 196.00, A3: 220.00, B3: 246.94,
       C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.00, A4: 440.00, B4: 493.88,
       C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99
     };
 
-    // Secuencia de 8 compases suaves (bajo cálido + arpegio + melodía elegante)
     const COMPASES = [
       { bajo: 'C4', arp: ['E4', 'G4', 'B4', 'E5', 'B4', 'G4'] },
       { bajo: 'A3', arp: ['E4', 'G4', 'B4', 'C5', 'E5', 'B4'] },
@@ -2120,7 +2118,6 @@
       masterGain = audioCtx.createGain();
       masterGain.gain.value = 0.001;
 
-      // Eco suave tipo salón elegante
       delayNode = audioCtx.createDelay();
       delayNode.delayTime.value = 0.42;
 
@@ -2247,7 +2244,6 @@
       }
     });
 
-    // Intento suave de inicio + desbloqueo automático en el primer toque/clic
     try {
       inicializarAudio();
       if (audioCtx && audioCtx.state === 'running') {
@@ -2352,7 +2348,6 @@
 
       ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
 
-      // Luces bokeh suaves que llenan todo el fondo continuamente
       for (let i = 0; i < lucesBokeh.length; i++) {
         const b = lucesBokeh[i];
         b.y += b.vy;
@@ -2371,7 +2366,6 @@
         ctx.restore();
       }
 
-      // Ondas doradas expansivas
       for (let i = ondasCanvas.length - 1; i >= 0; i--) {
         const o = ondasCanvas[i];
         o.radio += 10.5;
@@ -2386,7 +2380,6 @@
         if (o.alpha < 0.03) ondasCanvas.splice(i, 1);
       }
 
-      // Partículas de fuegos y confeti
       for (let i = particulas.length - 1; i >= 0; i--) {
         const p = particulas[i];
         p.vx *= 0.976;
